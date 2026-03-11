@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sydney Prayer Times | Chrome Extension</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        .glass {
+            background: rgba(255, 255, 255, 0.95);
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.2);
+        }
+        .hero-gradient {
+            background: linear-gradient(135deg, #0284c7 0%, #0f172a 100%);
+        }
+        html { scroll-behavior: smooth; }
+    </style>
+</head>
+<body class="bg-slate-50 text-slate-900 font-sans">
+
+    <!-- Navigation -->
+    <nav class="fixed w-full z-50 glass shadow-sm">
+        <div class="max-w-6xl mx-auto px-6 py-4 flex justify-between items-center">
+            <div class="flex items-center gap-2">
+                <span class="text-2xl">🌙</span>
+                <span class="font-bold text-xl tracking-tight">Sydney Prayer Times</span>
+            </div>
+            <div class="hidden md:flex gap-8 font-medium text-slate-600">
+                <a href="#features" class="hover:text-sky-600 transition">Features</a>
+                <a href="#privacy" class="hover:text-sky-600 transition">Privacy</a>
+                <a href="#support" class="hover:text-sky-600 transition">Support</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero-gradient pt-32 pb-20 px-6 text-white text-center">
+        <div class="max-w-4xl mx-auto">
+            <h1 class="text-5xl md:text-7xl font-extrabold mb-6">Stay Connected to Your Prayers in Sydney</h1>
+            <p class="text-xl md:text-2xl text-sky-100 mb-10 leading-relaxed">
+                The most accurate, lightweight Chrome extension for the Sydney Muslim community. 
+                Live countdowns, accurate timings, and a beautiful interface.
+            </p>
+            <div class="flex flex-col sm:flex-row justify-center gap-4">
+                <a href="#" class="bg-white text-sky-700 px-8 py-4 rounded-full font-bold text-lg hover:bg-sky-50 transition shadow-lg flex items-center justify-center gap-2">
+                    <img src="https://www.google.com/images/branding/product/2x/chrome_64dp.png" width="24" alt="Chrome">
+                    Add to Chrome (Free)
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features -->
+    <section id="features" class="py-20 px-6 max-w-6xl mx-auto">
+        <div class="grid md:grid-cols-3 gap-12">
+            <div class="text-center">
+                <div class="text-4xl mb-4">📍</div>
+                <h3 class="text-xl font-bold mb-2">Sydney Specific</h3>
+                <p class="text-slate-600">Calculated specifically for Sydney, Australia using the Aladhan API and local methods.</p>
+            </div>
+            <div class="text-center">
+                <div class="text-4xl mb-4">⏱️</div>
+                <h3 class="text-xl font-bold mb-2">Live Countdown</h3>
+                <p class="text-slate-600">Know exactly how many minutes are left until the next prayer at a single glance.</p>
+            </div>
+            <div class="text-center">
+                <div class="text-4xl mb-4">🛡️</div>
+                <h3 class="text-xl font-bold mb-2">Privacy Focused</h3>
+                <p class="text-slate-600">No tracking, no data collection, and no ads. Just your prayer times, nothing else.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Privacy Policy Section (Required for Chrome Store) -->
+    <section id="privacy" class="py-20 px-6 bg-white border-y border-slate-200">
+        <div class="max-w-3xl mx-auto">
+            <h2 class="text-3xl font-bold mb-8 text-center">Privacy Policy</h2>
+            <div class="prose prose-slate max-w-none text-slate-600 space-y-4">
+                <p>Last Updated: March 2026</p>
+                <p><strong>Sydney Prayer Times</strong> is committed to protecting your privacy. This policy explains our practices regarding your information.</p>
+                <h4 class="font-bold text-slate-900">Data Collection</h4>
+                <p>We do NOT collect any personally identifiable information (PII), location data, or browsing history. The extension operates locally in your browser.</p>
+                <h4 class="font-bold text-slate-900">Third-Party Services</h4>
+                <p>Our extension fetches prayer time data from the Aladhan API. No user-identifying information is sent to this API; we only request the public prayer schedule for the city of Sydney.</p>
+                <h4 class="font-bold text-slate-900">Permissions</h4>
+                <p>This extension requires no special permissions to run, ensuring your browser stays secure.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Support Section -->
+    <section id="support" class="py-20 px-6 text-center">
+        <div class="max-w-xl mx-auto">
+            <h2 class="text-3xl font-bold mb-4">Support & Feedback</h2>
+            <p class="text-slate-600 mb-8">Have questions or need help with the extension? We are here to help.</p>
+            <div class="bg-sky-50 p-6 rounded-2xl border border-sky-100">
+                <p class="font-medium text-sky-900">Email Support</p>
+                <a href="mailto:support@aboflah.store" class="text-sky-600 hover:underline">support@aboflah.store</a>
+            </div>
+        </div>
+    </section>
+
+    <footer class="py-10 text-center text-slate-400 text-sm">
+        <p>&copy; 2026 Sydney Prayer Times. All rights reserved.</p>
+    </footer>
+
+</body>
+</html>
